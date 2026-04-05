@@ -1,0 +1,29 @@
+{
+  "mod_id": "archipelago.palworld.somemod",
+  "name": "Some Test Mod",
+  "version": "1.0.0",
+  "description": "A test AP mod for Palworld with basic items, locations, and a goal.",
+  "depends": [],
+  "incompatible": [],
+  "capabilities": {
+    "items": [
+      { "name": "Test Item 1", "type": "progression" },
+      { "name": "Test Item 2", "type": "useful" },
+      { "name": "Test Filler", "type": "filler" }
+    ],
+    "locations": [
+      { "name": "Test Location 1" },
+      { "name": "Test Location 2", "logic": "(Can Access: Test Region)" }
+    ],
+    "regions": [
+      { "name": "Test Region" }
+    ],
+    "goals": [
+      {
+        "name": "collect_all",
+        "display": "Collect All Items",
+        "description": "Collect all test items to complete the game."
+      }
+    ]
+  }
+}
